@@ -1,0 +1,35 @@
+{
+  "name": "create-rxjs-solid-template",
+  "version": "0.1.0",
+  "description": "Create a new SolidJS + RxJS app with opinionated patterns",
+  "type": "module",
+  "bin": {
+    "create-rxjs-solid-template": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "template"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "solidjs",
+    "solid",
+    "rxjs",
+    "template",
+    "create-app",
+    "solid-rxjs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
